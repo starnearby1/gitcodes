@@ -1,0 +1,14 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+printlog/
+bt_log.txt
+orders.csv
+._orders.csv
+test_r/
+count_log.py
+*.pyd
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

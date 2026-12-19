@@ -1,0 +1,1 @@
+{"exchange": "SHFE", "instrument_id": "fu2701", "total_time": 300, "interval": 10, "order_volume": 4, "total_volume": 50, "order_direction": "buy", "class_name": "DemoTWAP", "strategy_name": "twap", "_extension": ".py"}
